@@ -1,1 +1,22 @@
+"""A simple calculator."""
 
+try:
+    first = float(input("First number: "))
+    operator = input("Choose + - * / : ").strip()
+    second = float(input("Second number: "))
+
+    if operator == "+":
+        print("Result:", first + second)
+    elif operator == "-":
+        print("Result:", first - second)
+    elif operator == "*":
+        print("Result:", first * second)
+    elif operator == "/":
+        if second == 0:
+            print("You cannot divide by zero.")
+        else:
+            print("Result:", first / second)
+    else:
+        print("Unknown operator.")
+except ValueError:
+    print("Please enter a valid number.")
