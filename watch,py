@@ -1,4 +1,4 @@
-watch.py
+watch.py.
 """Crazy automatic watch: drag to spin the rotor, W to wind, C for crazy mode."""
 import colorsys
 import math
